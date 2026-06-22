@@ -41,7 +41,7 @@ public class SecurityConfig {
                 // CRUD legado de pacientes sigue libre; el PATCH de contacto se cierra abajo.
                 .requestMatchers("/api/v1/patients/*/contact").authenticated()
                 .requestMatchers("/api/v1/patients/**").permitAll()
-                .requestMatchers("/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll()
+                .requestMatchers("/v3/api-docs", "/v3/api-docs.yaml", "/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll()
                 .requestMatchers("/h2-console/**").permitAll()
                 .requestMatchers("/actuator/health", "/actuator/info").permitAll()
                 // Endpoints internos consumidos por otros MS (ms-login-user, etc.).
